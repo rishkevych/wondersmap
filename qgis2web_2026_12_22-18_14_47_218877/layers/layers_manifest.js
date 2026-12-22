@@ -1,0 +1,1 @@
+window.OGIS_LAYER_MANIFEST = {"version":1,"generator":"qgis2web","mapFormat":"leaflet","projectTitle":"project","nextPermalink":2,"layers":[{"qgisId":"ukraina_69120fc7_594d_44a7_b8bb_ad43cca1bd5d","permalink":"001","dataHash":"sha256:d540b9c610e159cfb4f2c933f266589f2e8a73f08d8439b288e26792156d3800","pbfHash":null,"pbfOptions":null,"outputKey":"ukraina_2"}]};
